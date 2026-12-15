@@ -10,7 +10,18 @@
       "sizeBytes": 936487,
       "minAppVersion": 1,
       "isPro": false,
-      "publishedAt": "2026-11-15"
+      "publishedAt": "2026-11-15",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/holiday-2026-1-catalog.zip",
+        "sha256": "e402271ec2ff20db6b4aa286c6856d7cefaafea508c195916d02fce1c98c403e",
+        "sizeBytes": 200603
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/holiday-2026-1-content.zip",
+        "sha256": "7ee980bf4e7d7dca71efd11688c650ec4e69ab8180fba5426c2651c96574a297",
+        "sizeBytes": 932778
+      },
+      "templateCount": 6
     },
     {
       "id": "valentine-2027",
@@ -21,7 +32,18 @@
       "sizeBytes": 1124620,
       "minAppVersion": 1,
       "isPro": false,
-      "publishedAt": "2026-11-14"
+      "publishedAt": "2026-11-14",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/valentine-2027-2-catalog.zip",
+        "sha256": "aa8b3401b6bd373dde2f7aa89428a74c3c0f868de7feaed6d2208aca0fb54a6d",
+        "sizeBytes": 238018
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/valentine-2027-2-content.zip",
+        "sha256": "9c82c383fff7c877127c06e65bc662c1e89efd90804265e497cedd58e463c762",
+        "sizeBytes": 1120602
+      },
+      "templateCount": 6
     },
     {
       "id": "decor-basics-2027",
@@ -32,7 +54,18 @@
       "sizeBytes": 1705792,
       "minAppVersion": 5,
       "isPro": false,
-      "publishedAt": "2026-11-17"
+      "publishedAt": "2026-11-17",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/decor-basics-2027-1-catalog.zip",
+        "sha256": "7cd06b2b08ea267e4eafff87f255326d7968cd8ae33e854724cee396ccf16dae",
+        "sizeBytes": 217040
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/decor-basics-2027-1-content.zip",
+        "sha256": "4b9f2658013e212a815cce1e8bd607cbd56a453aaadd8509ddeabe54614de32b",
+        "sizeBytes": 1703925
+      },
+      "templateCount": 0
     },
     {
       "id": "doodle-stickers-1",
@@ -43,7 +76,18 @@
       "sizeBytes": 1079478,
       "minAppVersion": 5,
       "isPro": false,
-      "publishedAt": "2026-11-17"
+      "publishedAt": "2026-11-17",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/doodle-stickers-1-1-catalog.zip",
+        "sha256": "8b8640372b2c374ba9450e59d848c380b9184e89b8afac6e5873c1f3846c2262",
+        "sizeBytes": 254942
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/doodle-stickers-1-1-content.zip",
+        "sha256": "2444200438b24b6ce3ae71ae3eb4d7e2528d0ed4a573c7b0627a91d084ac835e",
+        "sizeBytes": 1076703
+      },
+      "templateCount": 0
     },
     {
       "id": "emoji-stickers-1",
@@ -54,7 +98,18 @@
       "sizeBytes": 1319454,
       "minAppVersion": 5,
       "isPro": false,
-      "publishedAt": "2026-11-17"
+      "publishedAt": "2026-11-17",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/emoji-stickers-1-1-catalog.zip",
+        "sha256": "9c5b6b4878c708d6f4152bc6c2795d4fa6e5f8fc2ba118b7b0509c8357ae1404",
+        "sizeBytes": 282054
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/emoji-stickers-1-1-content.zip",
+        "sha256": "d5f12a7730aa1eb77e5efcf874e4d440ca6e030b542f7dc7e0f1f95a75c1af0d",
+        "sizeBytes": 1315237
+      },
+      "templateCount": 0
     },
     {
       "id": "paper-textures-1",
@@ -65,7 +120,18 @@
       "sizeBytes": 1848013,
       "minAppVersion": 5,
       "isPro": false,
-      "publishedAt": "2026-11-17"
+      "publishedAt": "2026-11-17",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/paper-textures-1-1-catalog.zip",
+        "sha256": "b1ce5fd9b7494d22daf4c06e6c9459cf176c299280a9a10adffa2417203ac7af",
+        "sizeBytes": 117843
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/paper-textures-1-1-content.zip",
+        "sha256": "f12a655fb43c57c16098b2ff298037ff347c013adf56ce0862069e2db260ab0b",
+        "sizeBytes": 1847057
+      },
+      "templateCount": 0
     },
     {
       "id": "zine-bold-1",
@@ -76,7 +142,18 @@
       "sizeBytes": 4217458,
       "minAppVersion": 12,
       "isPro": false,
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-11-19",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/zine-bold-1-1-catalog.zip",
+        "sha256": "2373e39c3de03a655b81ca95055728d01b956d2ab23d59c3e1ec370059c934b2",
+        "sizeBytes": 894250
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/zine-bold-1-1-content.zip",
+        "sha256": "12719367ea6a04353aa89a8733ace65378f1e39f8a504cdcd1f7c9fe550e5187",
+        "sizeBytes": 4118150
+      },
+      "templateCount": 5
     },
     {
       "id": "sticker-bomb-1",
@@ -87,7 +164,18 @@
       "sizeBytes": 2374419,
       "minAppVersion": 12,
       "isPro": false,
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-11-19",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/sticker-bomb-1-1-catalog.zip",
+        "sha256": "857e99774971472a8a5030f98ff6d50654fda4e06caf436ee9659fdd131f352d",
+        "sizeBytes": 495852
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/sticker-bomb-1-1-content.zip",
+        "sha256": "730b2c428de8e351ba3cb09b5aada028290a6663ee612b31dc72ae4a7db6ac60",
+        "sizeBytes": 1959018
+      },
+      "templateCount": 5
     },
     {
       "id": "scrapbook-dump-1",
@@ -98,7 +186,18 @@
       "sizeBytes": 3214884,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-11-19",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/scrapbook-dump-1-2-catalog.zip",
+        "sha256": "43d6bf0f19d0b9a4923e3a5fb713d1c297442307eb92569bf1d2fb30d462fe38",
+        "sizeBytes": 570606
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/scrapbook-dump-1-2-content.zip",
+        "sha256": "9c0d31774036304818a002d964916f7fca4fc98e0557434a5afd0bef05d15641",
+        "sizeBytes": 2400869
+      },
+      "templateCount": 6
     },
     {
       "id": "notes-texts-1",
@@ -109,7 +208,18 @@
       "sizeBytes": 1406049,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-11-19",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/notes-texts-1-2-catalog.zip",
+        "sha256": "61ba14a5acf57a2a7c6e1c4573b680b4cb0b2abb386a0987bea2be26b5becf3e",
+        "sizeBytes": 347213
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/notes-texts-1-2-content.zip",
+        "sha256": "af3d3243f0949a3dcd184a0e5202095ba2644a49c6fc7d107cb1f3a6aeb86867",
+        "sizeBytes": 1397603
+      },
+      "templateCount": 5
     },
     {
       "id": "digicam-night-1",
@@ -120,7 +230,18 @@
       "sizeBytes": 1761979,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-11-19",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/digicam-night-1-2-catalog.zip",
+        "sha256": "68b3ceb87d741d6420452e63953bb7bdeb4afb1c6b7ef26526dd4ea9c5bcee7a",
+        "sizeBytes": 369003
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/digicam-night-1-2-content.zip",
+        "sha256": "3c66d2e8056aef6c68f08abfe9236af08f8b23847b58e963fde6622b7380e9f0",
+        "sizeBytes": 1541241
+      },
+      "templateCount": 5
     },
     {
       "id": "pets-memes-2027",
@@ -131,51 +252,106 @@
       "sizeBytes": 746849,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-11-17"
+      "publishedAt": "2026-11-17",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/pets-memes-2027-2-catalog.zip",
+        "sha256": "c6c160768a2895270d5841e52da7714add1911bada76d64db1b0ab3bc6686d44",
+        "sizeBytes": 100521
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/pets-memes-2027-2-content.zip",
+        "sha256": "447d86da374bdbb399d017bb018a1f41f08e79568be63bbd4a825c4455ab59e2",
+        "sizeBytes": 745014
+      },
+      "templateCount": 3
     },
     {
       "id": "bao-hy-1",
-      "name": "Báo hỷ",
+      "name": "B\u00e1o h\u1ef7",
       "version": 4,
       "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/bao-hy-1-4.zip",
       "sha256": "187ad99cc83d6bfa7bf0decacf3d4c09dbe5717910f48b7db0ee8be74f639e39",
       "sizeBytes": 2312763,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-11-19"
+      "publishedAt": "2026-11-19",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/bao-hy-1-4-catalog.zip",
+        "sha256": "6a8e877ef19665c2f8798d5297c0cb43e0a81c02e32cb2c37cf012be1af52616",
+        "sizeBytes": 409545
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/bao-hy-1-4-content.zip",
+        "sha256": "eb6630fbb750c8bbd524a36f2772bbd66aefa9fddc47cc93b6cc504b626f3647",
+        "sizeBytes": 1472299
+      },
+      "templateCount": 6
     },
     {
       "id": "tet-genz-2027",
-      "name": "Tết Gen Z",
+      "name": "T\u1ebft Gen Z",
       "version": 1,
       "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-genz-2027-1.zip",
       "sha256": "c57f3ef4262e433acaa1f2ce467b5dd4108a6250c14bf3537eefd9294e69c3fa",
       "sizeBytes": 3349277,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-12-14T08:00:00Z"
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-genz-2027-1-catalog.zip",
+        "sha256": "2022ef95b8817b6964b92860052308d4c42d4919f66ccd539fc8ffd6bd317dd6",
+        "sizeBytes": 584276
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-genz-2027-1-content.zip",
+        "sha256": "907ca8cca802191257c8682a661766a398e2f6eb5be487ae6dfde2515eda8fa3",
+        "sizeBytes": 3119725
+      },
+      "templateCount": 6
     },
     {
       "id": "tet-do-vang-2027",
-      "name": "Tết đỏ vàng",
+      "name": "T\u1ebft \u0111\u1ecf v\u00e0ng",
       "version": 1,
       "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-do-vang-2027-1.zip",
       "sha256": "0d54f6ae14ffd7b101dcca85b3d25a06bf9f12c723305bfd4560f97429912e67",
       "sizeBytes": 3807685,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-12-14T09:00:00Z"
+      "publishedAt": "2026-12-14T09:00:00Z",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-do-vang-2027-1-catalog.zip",
+        "sha256": "60650b2f1f594abfd2c7fee9e2ab6a4a6e89a01c698dc6d93d8f878283367097",
+        "sizeBytes": 631207
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-do-vang-2027-1-content.zip",
+        "sha256": "5e3d71504b874224dd8f1081d127b3dad3a6edd08743f99f0e4917cc54485396",
+        "sizeBytes": 2887917
+      },
+      "templateCount": 6
     },
     {
       "id": "tet-mai-dao-2027",
-      "name": "Xuân mai đào",
+      "name": "Xu\u00e2n mai \u0111\u00e0o",
       "version": 1,
       "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-mai-dao-2027-1.zip",
       "sha256": "439ed7802faa960612f6d32fe927b335ab7a9a5c879077c724a7a7ffc4ab0f45",
       "sizeBytes": 4345105,
       "minAppVersion": 13,
       "isPro": false,
-      "publishedAt": "2026-12-14T10:00:00Z"
+      "publishedAt": "2026-12-14T10:00:00Z",
+      "catalog": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-mai-dao-2027-1-catalog.zip",
+        "sha256": "ff68537f081628dec2e63ebad7fed202442985d5328ecd57b2d45c5989111806",
+        "sizeBytes": 744258
+      },
+      "content": {
+        "url": "https://seamo-packs.dreammaker-studio.workers.dev/packs/tet-mai-dao-2027-1-content.zip",
+        "sha256": "727c504c05b4ffc2a60722fc8437216e16521c2bb2b7997f2b638b79eb2317ee",
+        "sizeBytes": 3427403
+      },
+      "templateCount": 6
     }
   ],
   "retired": []
